@@ -1,0 +1,6 @@
+ollama
+sqlite-utils
+mindsdb-sdk
+click
+rich
+typing-extensions
